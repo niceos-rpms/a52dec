@@ -1,0 +1,131 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:a52dec:a52dec:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "libtool",
+      "make"
+    ],
+    "Provides": [
+      "a52dec-devel = 0.7.4-1",
+      "a52dec-libs = 0.7.4-1"
+    ],
+    "Requires": [
+      "liba52(x86-64) = 0.7.4-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/a52dec@0.7.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2ed3480c19c8803444e2c36a0d36d255da1a22ca56d3ac84abfb2c09e0fb5259",
+  "metadata_format": 2,
+  "package_dir": "a52dec",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/a52dec.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "a52dec_0.7.4.orig.tar.gz",
+        "gost12": "4eaa3fd8d37bd941e041a785f2c79bbdecd36c9b7362be86c45dfa592aa4adb2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "a52dec_0.7.4.orig.tar.gz",
+        "remote_url": "http://deb.debian.org/debian/pool/main/a/a52dec/a52dec_0.7.4.orig.tar.gz",
+        "sha256": "a21d724ab3b3933330194353687df82c475b5dfb997513eef4c25de6c865ec33",
+        "size": 241507,
+        "token": "http://deb.debian.org/debian/pool/main/a/a52dec/a52dec_0.7.4.orig.tar.gz",
+        "wanted": "a52dec_0.7.4.orig.tar.gz"
+      },
+      {
+        "dst_name": "a52dec-configure-optflags.patch",
+        "gost12": "790c348e8ac3824406e75bf756085880267910fac2422b0a87cfcbce151abfd8",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "a52dec-configure-optflags.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/a52dec/raw/rawhide/f/a52dec-configure-optflags.patch",
+        "sha256": "1bd99dd6b37bef6da0c8ceab045f7f347271d7ce4d9a3d889186c0701fa0baac",
+        "size": 833,
+        "token": "https://src.fedoraproject.org/rpms/a52dec/raw/rawhide/f/a52dec-configure-optflags.patch",
+        "wanted": "a52dec-configure-optflags.patch"
+      },
+      {
+        "dst_name": "liba52-silence.patch",
+        "gost12": "31fb38e5b561e7ee716c17defb7ee6b99340348c6aeeaf60f0e68c63fb7cf105",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "liba52-silence.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/a52dec/raw/rawhide/f/liba52-silence.patch",
+        "sha256": "88132787bb7396e9bd71a5f22d3dc855eaa2e859d10bffc91b594b9dbc9e575a",
+        "size": 568,
+        "token": "https://src.fedoraproject.org/rpms/a52dec/raw/rawhide/f/liba52-silence.patch",
+        "wanted": "liba52-silence.patch"
+      }
+    ],
+    "patches_total": 2,
+    "sources_total": 1,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.7.4-1",
+    "gost12": "5d4e1bcd68e159a3d66de63eea174d7d13f1207c0cdb0ddbb2bdc70c2c4680a0",
+    "license": "GPL-2.0-only",
+    "name_tag": "a52dec",
+    "preprocessed_sha256": "7bd6dc9bfbc4c3be42441bf51c4770aea4740a9751c107227bdcbd450052a4aa",
+    "release": "1",
+    "sha256": "ed9e1d5a650f5642e3dbd2a076e56ed8436971a011962695f61667e2e03eeb49",
+    "summary": "Small test program for liba52",
+    "url": "http://liba52.sourceforge.net",
+    "version": "0.7.4"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "deb.debian.org",
+      "liba52.sourceforge.net",
+      "src.fedoraproject.org"
+    ]
+  }
+}
